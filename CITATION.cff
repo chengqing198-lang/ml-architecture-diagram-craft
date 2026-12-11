@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this skill or CLI toolkit in your research workflow, please cite it as below."
+type: software
+title: "ML Architecture Diagram Craft: CCF-A x AlphaEarth 3D+2D Isometric Vector Primitives and PyMuPDF Hygiene Auditor"
+version: "1.0.0"
+date-released: "2026-12-10"
+license: MIT
+repository-code: "https://github.com/chengqing198-lang/ml-architecture-diagram-craft"
+url: "https://github.com/chengqing198-lang/ml-architecture-diagram-craft"
+abstract: "Publication-grade 3D+2D isometric machine-learning and physics-guided neural architecture diagram vector primitives (IsoPlate, 159.20 mm TrueType Times New Roman) and automated PyMuPDF zero-collision auditor."
+authors:
+  - family-names: "Wang"
+    given-names: "Chenchen"
+    orcid: "https://orcid.org/0009-0005-4884-3861"
+    affiliation: "Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences; University of Chinese Academy of Sciences"
+keywords:
+  - architecture-diagram
+  - deep-learning
+  - scientific-visualization
+  - isometric-graphics
+  - matplotlib
+  - pymupdf
+  - agent-skill
